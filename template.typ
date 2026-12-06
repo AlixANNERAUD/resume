@@ -54,7 +54,9 @@
   #context strong(if text.lang == "fr" [#label~:] else [#label:]) #body
 ]
 
-#let resume(name: "", tagline: none, contacts: (), lang: "en", body) = {
+// The optional `photo` argument of `resume` is an `image(...)` call. The
+// header crops it to a circle.
+#let resume(name: "", tagline: none, contacts: (), photo: none, lang: "en", body) = {
   set document(title: name + " - Resume", author: name)
   set page(paper: "a4", margin: (x: 0.65in, top: 0.5in, bottom: 0.55in))
   set text(font: serif, size: 10pt, lang: lang)
@@ -62,7 +64,7 @@
   set list(marker: [•], indent: 0.3em, body-indent: 0.55em, spacing: 0.5em)
   show link: it => it
 
-  align(center)[
+  let header = align(center)[
     #text(size: 17pt, weight: "bold", tracking: 0.03em, upper(name))
     #v(0.6em, weak: true)
     #contacts.join(sep)
@@ -71,6 +73,24 @@
       emph(tagline)
     }
   ]
+
+  // The portrait is placed at the left edge of the header. It does not
+  // take space from the centred lines, and its diameter equals the header
+  // height, so the photo adds no height to the page.
+  if photo == none {
+    header
+  } else {
+    layout(region => {
+      let diameter = measure(header, width: region.width).height
+      block(width: 100%, {
+        place(left + horizon, box(clip: true, radius: 50%, {
+          set image(width: diameter, height: diameter, fit: "cover")
+          photo
+        }))
+        header
+      })
+    })
+  }
   v(4pt)
 
   body
