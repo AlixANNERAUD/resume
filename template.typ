@@ -74,7 +74,7 @@
     }
   ]
 
-  // The portrait is placed over the left margin of the header. It does not
+  // The portrait is placed at the left edge of the header. It does not
   // take space from the centred lines, and its diameter equals the header
   // height, so the photo adds no height to the page.
   if photo == none {
