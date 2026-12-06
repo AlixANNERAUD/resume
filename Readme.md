@@ -4,6 +4,7 @@ My curriculum vitae, in English and French, written with [Typst](https://typst.a
 
 - `template.typ`: shared single-column A4 layout with one serif, black text with grey details, bold section headings over a thin rule.
 - `English/Resume.typ` and `Français/Resume.typ`: the content of each version.
+- `photo.jpg`: the portrait in the header, a 600 × 600 px square. The template crops it to a circle whose diameter is the height of the header, so the photo adds no height to the page.
 
 ## Build locally
 

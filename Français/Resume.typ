@@ -3,6 +3,7 @@
 #resume(
   name: "Alix ANNERAUD",
   tagline: [Ingénieur sécurité chez Memo Bank, élève-ingénieur en informatique],
+  photo: image("../photo.jpg"),
   lang: "fr",
   contacts: (
     link("mailto:alix@anneraud.fr")[alix\@anneraud.fr],
