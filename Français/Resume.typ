@@ -96,7 +96,7 @@
     at: [xila.dev],
     dates: [Rust, WebAssembly, LVGL],
   )[
-    - Création d’un OS Rust open source pour microcontrôleurs, avec des applications WebAssembly sur Wasmi.
+    - Création d’un OS Rust open source pour microcontrôleurs~: applications WebAssembly sur WAMR ou Wasmi.
   ]
 
   #entry(
@@ -140,9 +140,9 @@
     [Mini Train Store],
     url: "https://github.com/AlixANNERAUD/mini_train_store",
     at: [GitHub],
-    dates: [Odoo, Docker, Vue.js, WXT],
+    dates: [Vendure, Next.js, Docker, Vue.js, WXT],
   )[
-    - Boutique Odoo d’un commerce familial de trains miniatures et extension qui collecte ses annonces Leboncoin.
+    - Boutique Vendure d’un commerce familial de trains miniatures et extension collectant ses annonces Leboncoin.
   ]
 
   #entry(
