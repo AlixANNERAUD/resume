@@ -8,6 +8,10 @@
 // Middle dot between items on one line.
 #let sep = [#h(0.4em)·#h(0.4em)]
 
+// Phone number for the header, given with `--input phone=...` at build time.
+// The published PDFs and these sources are public, so they do not contain it.
+#let phone = sys.inputs.at("phone", default: none)
+
 // Section heading: bold title over a thin full-width rule.
 #let section(title) = {
   v(10pt, weak: true)
@@ -54,6 +58,7 @@
   #context strong(if text.lang == "fr" [#label~:] else [#label:]) #body
 ]
 
+// The header skips the entries of `contacts` that are `none`.
 // The optional `photo` argument of `resume` is an `image(...)` call. The
 // header crops it to a circle.
 #let resume(name: "", tagline: none, contacts: (), photo: none, lang: "en", body) = {
@@ -67,7 +72,7 @@
   let header = align(center)[
     #text(size: 17pt, weight: "bold", tracking: 0.03em, upper(name))
     #v(0.6em, weak: true)
-    #contacts.join(sep)
+    #contacts.filter(contact => contact != none).join(sep)
     #if tagline != none {
       v(0.5em, weak: true)
       emph(tagline)
