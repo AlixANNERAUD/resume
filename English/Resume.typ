@@ -124,7 +124,7 @@
     at: [Centre Henri Becquerel],
     dates: [Django, Vue.js, PostgreSQL, Docker],
   )[
-    - Led a 6-person agile team (\~20~h/week) building a prescription-review app for clinical pharmacists.
+    - Led an 8-person agile team (\~20~h/week) building a prescription-review app for clinical pharmacists.
   ]
 
   #entry(

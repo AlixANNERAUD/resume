@@ -124,7 +124,7 @@
     at: [Centre Henri Becquerel],
     dates: [Django, Vue.js, PostgreSQL, Docker],
   )[
-    - Pilotage d’une équipe agile de 6~personnes (\~20~h/semaine) pour une application d’aide à la validation des prescriptions destinée aux pharmaciens cliniciens.
+    - Pilotage d’une équipe agile de 8~personnes (\~20~h/semaine) pour une application d’aide à la validation des prescriptions destinée aux pharmaciens cliniciens.
   ]
 
   #entry(
