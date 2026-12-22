@@ -7,7 +7,7 @@
   lang: "fr",
   contacts: (
     link("mailto:alix@anneraud.fr")[alix\@anneraud.fr],
-    [07~81~85~08~69],
+    phone,
     link("https://alix.anneraud.fr/fr/")[alix.anneraud.fr],
     link("https://github.com/AlixANNERAUD")[GitHub],
     link("https://www.linkedin.com/in/Alix-ANNERAUD")[LinkedIn],

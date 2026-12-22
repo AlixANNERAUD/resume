@@ -17,6 +17,16 @@ typst compile --root . --ignore-system-fonts Français/Resume.typ Resume.frança
 
 Use `typst watch` with the same arguments to rebuild on every change. Each version must fit on a single A4 page.
 
+### Add a phone number
+
+The published PDFs do not show a phone number. To add one to a private copy, give it at build time:
+
+```sh
+typst compile --root . --ignore-system-fonts --input phone="+33 6 00 00 00 00" English/Resume.typ Resume.english.phone.pdf
+```
+
+Do not commit the number, and do not add it to the workflow: this repository is public.
+
 ## Fonts
 
 The text is set in New Computer Modern, the Computer Modern design of LaTeX, which ships inside the Typst binary, so no font files are needed. `--ignore-system-fonts` keeps the output identical everywhere. New Computer Modern is licensed under the GUST Font License.
